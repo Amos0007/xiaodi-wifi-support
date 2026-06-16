@@ -48,7 +48,7 @@ export const providers: ProviderItem[] = [
         badge: "Home Package",
         summary:
           "Unifi Home Fibre package for household users. Suitable for browsing, streaming, online classes, gaming and multi-device home usage.",
-        image: "/plans/unifiHome.jpg",
+        image: "/plans/UnifiHome.jpg",
         plans: [
           {
             name: "100Mbps",
